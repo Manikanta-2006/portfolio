@@ -74,7 +74,7 @@
                         <i class="fas fa-user-astronaut"></i>
                     </div>
                 </div>
-                <div class="about-text" data-aos="fade-left">
+                <div class="about-text" data-aos="fade-up">
                     <h3>Tech Enthusiast & Problem Solver</h3>
                     <p>I am a Computer Science student specializing in backend systems, AI applications, and full-stack
                         development. My passion lies in building scalable web applications, interactive AI chat
@@ -90,6 +90,26 @@
                         <div class="achievement-item">
                             <i class="fab fa-hackerrank"></i>
                             <span>5 Star Python</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-education" data-aos="fade-left">
+                    <h3>Education</h3>
+                    <div class="education-timeline">
+                        <div class="edu-item">
+                            <h4 class="edu-degree">B.Tech in CSE</h4>
+                            <div class="edu-school">Lovely Professional University | CGPA: 7.60</div>
+                            <div class="edu-date">Aug 2023 - Present</div>
+                        </div>
+                        <div class="edu-item">
+                            <h4 class="edu-degree">Intermediate</h4>
+                            <div class="edu-school">Sri Chaitanya Junior College | 94.7%</div>
+                            <div class="edu-date">Jun 2021 - Mar 2023</div>
+                        </div>
+                        <div class="edu-item">
+                            <h4 class="edu-degree">Matriculation</h4>
+                            <div class="edu-school">Vidyanjali High School | 72.2%</div>
+                            <div class="edu-date">Jun 2016 - Mar 2021</div>
                         </div>
                     </div>
                 </div>
@@ -208,21 +228,23 @@
     <section id="experience" class="experience">
         <div class="container">
             <h2 class="section-title" data-aos="fade-up">Experience</h2>
-            <div class="timeline">
-                <div class="timeline-item" data-aos="fade-left">
-                    <div class="timeline-content tilt-card">
-                        <div class="date">Summer 2024</div>
-                        <h3>Summer of AI Internship</h3>
-                        <h4>VISWAM.AI, Swecha Telangana & IIIT Hyderabad</h4>
-                        <p>Worked on cutting-edge AI applications and developed open-source solutions for real-world
-                            problems. Collaborated with a team to build scalable AI models.</p>
-                        <div class="tags">
-                            <span>Python</span>
-                            <span>Streamlit</span>
-                            <span>React.js</span>
-                            <span>GenAI</span>
-                        </div>
-                    </div>
+            <div class="experience-card tilt-card" data-aos="fade-up">
+                <div class="date">Summer 2024</div>
+                <h3>Summer of AI Internship</h3>
+                <h4>VISWAM.AI, Swecha Telangana & IIIT Hyderabad</h4>
+                <ul class="experience-list">
+                    <li><i class="fas fa-check-circle"></i> Participated in an intensive AI internship program, gaining
+                        hands-on experience in building impactful technology solutions.</li>
+                    <li><i class="fas fa-check-circle"></i> Worked on projects contributing to open-source platforms,
+                        focusing on solving challenges relevant to the Global South.</li>
+                    <li><i class="fas fa-check-circle"></i> Collaborated with mentors and peers to develop practical AI
+                        applications and documented open-source contributions.</li>
+                </ul>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Streamlit</span>
+                    <span>React.js</span>
+                    <span>GenAI</span>
                 </div>
             </div>
         </div>
@@ -230,7 +252,7 @@
 
     <section id="achievements" class="achievements">
         <div class="container">
-            <h2 class="section-title" data-aos="fade-up">Achievements & Certifications</h2>
+            <h2 class="section-title" data-aos="fade-up">Achievements</h2>
             <div class="achievements-grid">
                 <a href="#" class="achievement-card tilt-card" data-aos="zoom-in" target="_blank">
                     <div class="icon-box"><i class="fab fa-hackerrank"></i></div>
@@ -242,17 +264,70 @@
                     <h3>100+ Problems</h3>
                     <p>LeetCode Data Structures & Algorithms</p>
                 </a>
-                <a href="assets/Cloud Computing nptel.pdf" class="achievement-card tilt-card" data-aos="zoom-in"
-                    data-aos-delay="200" target="_blank">
-                    <div class="icon-box"><i class="fas fa-cloud"></i></div>
-                    <h3>Cloud Computing</h3>
-                    <p>NPTEL Certification</p>
-                </a>
-                <a href="#" class="achievement-card tilt-card" data-aos="zoom-in" data-aos-delay="300" target="_blank">
-                    <div class="icon-box"><i class="fas fa-certificate"></i></div>
-                    <h3>OOP & DSA</h3>
-                    <p>Certified Mastery</p>
-                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Certifications</h2>
+            <div class="achievements-grid">
+                <div class="cert-wrapper" data-aos="zoom-in">
+                    <div class="cert-inner">
+                        <div class="cert-front">
+                            <a href="assets/Cloud Computing nptel.pdf" class="achievement-card" target="_blank">
+                                <div class="icon-box"><i class="fas fa-cloud"></i></div>
+                                <h3>Cloud Computing</h3>
+                                <p>NPTEL Certification</p>
+                            </a>
+                        </div>
+                        <div class="cert-back">
+                            <iframe src="assets/Cloud Computing nptel.pdf#toolbar=0&navpanes=0&scrollbar=0" frameborder="0" scrolling="no"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="cert-wrapper" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="cert-inner">
+                        <div class="cert-front">
+                            <a href="assets/cse pathshala.pdf" class="achievement-card" target="_blank">
+                                <div class="icon-box"><i class="fas fa-certificate"></i></div>
+                                <h3>OOP & DSA</h3>
+                                <p>CSE Pathshala</p>
+                            </a>
+                        </div>
+                        <div class="cert-back">
+                            <iframe src="assets/cse pathshala.pdf#toolbar=0&navpanes=0&scrollbar=0" frameborder="0" scrolling="no"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="cert-wrapper" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="cert-inner">
+                        <div class="cert-front">
+                            <a href="assets/Coursera software engineering.pdf" class="achievement-card" target="_blank">
+                                <div class="icon-box"><i class="fas fa-project-diagram"></i></div>
+                                <h3>Software Dev Processes</h3>
+                                <p>Coursera Certification</p>
+                            </a>
+                        </div>
+                        <div class="cert-back">
+                            <iframe src="assets/Coursera software engineering.pdf#toolbar=0&navpanes=0&scrollbar=0" frameborder="0" scrolling="no"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="cert-wrapper" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="cert-inner">
+                        <div class="cert-front">
+                            <a href="assets/Coursera tcp:ip.pdf" class="achievement-card" target="_blank">
+                                <div class="icon-box"><i class="fas fa-medal"></i></div>
+                                <h3>TCP/IP</h3>
+                                <p>T</p>
+                            </a>
+                        </div>
+                        <div class="cert-back">
+                            <iframe src="assets/Coursera tcp:ip.pdf#toolbar=0&navpanes=0&scrollbar=0" frameborder="0" scrolling="no"></iframe>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>

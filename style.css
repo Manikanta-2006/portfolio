@@ -194,6 +194,7 @@ section {
     font-size: 3rem;
     background: linear-gradient(to right, var(--secondary), var(--accent));
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
     display: inline-block;
     position: relative;
@@ -383,9 +384,53 @@ section {
 
 .about-grid {
     display: grid;
-    grid-template-columns: 0.8fr 1.2fr;
-    gap: 5rem;
+    grid-template-columns: 0.8fr 1.2fr 1fr;
+    gap: 3rem;
     align-items: center;
+}
+
+.about-education h3 {
+    margin-bottom: 1.5rem;
+    color: var(--text-main);
+}
+
+.education-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.edu-item {
+    background: var(--glass);
+    border: 1px solid var(--border);
+    padding: 1.2rem;
+    border-radius: 12px;
+    transition: var(--ease);
+}
+
+.edu-item:hover {
+    transform: translateY(-5px);
+    border-color: var(--secondary);
+    background: rgba(255, 255, 255, 0.05);
+    box-shadow: 0 10px 20px rgba(59, 130, 246, 0.1);
+}
+
+.edu-degree {
+    color: var(--accent);
+    font-size: 1.1rem;
+    margin-bottom: 0.3rem;
+}
+
+.edu-school {
+    font-size: 0.9rem;
+    color: var(--text-main);
+    margin-bottom: 0.3rem;
+    font-weight: 500;
+}
+
+.edu-date {
+    font-size: 0.8rem;
+    color: var(--text-muted);
 }
 
 .img-card {
@@ -502,6 +547,7 @@ section {
     margin-bottom: 1.5rem;
     background: linear-gradient(45deg, var(--primary), var(--secondary));
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
@@ -523,6 +569,76 @@ section {
     border-color: var(--secondary);
 }
 
+.cert-wrapper {
+    position: relative;
+    perspective: 1500px;
+    z-index: 10;
+    height: 300px;
+}
+
+.cert-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transform-style: preserve-3d;
+}
+
+.cert-wrapper:hover .cert-inner {
+    transform: rotateY(180deg);
+}
+
+.cert-front,
+.cert-back {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    border-radius: 20px;
+}
+
+.cert-front .achievement-card {
+    height: 100%;
+    margin: 0;
+}
+
+.cert-back {
+    transform: rotateY(180deg);
+    background: var(--card);
+    border: 1px solid var(--secondary);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+}
+
+.cert-back iframe {
+    width: 100%;
+    height: 100%;
+    border-radius: 14px;
+    background: #ffffff;
+    border: none;
+}
+
+.no-cert {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--glass);
+    border-radius: 14px;
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    font-style: italic;
+    backdrop-filter: blur(10px);
+}
+
 .icon-box {
     width: 70px;
     height: 70px;
@@ -536,51 +652,63 @@ section {
     color: var(--accent);
 }
 
-.timeline {
-    position: relative;
-    max-width: 800px;
-    margin: 0 auto;
-}
-
-.timeline::after {
-    content: '';
-    position: absolute;
-    width: 2px;
-    background: var(--border);
-    top: 0;
-    bottom: 0;
-    left: 50%;
-    margin-left: -1px;
-}
-
-.timeline-item {
-    padding: 10px 40px;
-    position: relative;
-    width: 50%;
-    box-sizing: border-box;
-}
-
-.timeline-item::after {
-    content: '';
-    position: absolute;
-    width: 20px;
-    height: 20px;
-    right: -10px;
-    top: 20px;
-    background: var(--bg-dark);
-    border: 4px solid var(--secondary);
-    border-radius: 50%;
-    z-index: 1;
-}
-
-.timeline-content {
-    background: var(--glass);
-    padding: 2rem;
-    border-radius: 15px;
+.experience-card {
+    background: var(--card);
+    padding: 3.5rem;
+    border-radius: 20px;
     border: 1px solid var(--border);
+    transition: var(--ease);
+    width: 100%;
+}
+
+.experience-card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+.experience-card h3 {
+    font-size: 2rem;
+    margin: 0.5rem 0;
+    color: var(--text-main);
+}
+
+.experience-card h4 {
+    font-size: 1.2rem;
+    color: var(--primary);
+    margin-bottom: 1.5rem;
+}
+
+.experience-card p {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+}
+
+.experience-list {
+    margin: 1.5rem 0 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.experience-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.experience-list li i {
+    color: var(--primary);
+    margin-top: 5px;
+    font-size: 1.1rem;
 }
 
 .date {
+    display: inline-block;
     color: var(--accent);
     font-weight: 700;
     margin-bottom: 0.5rem;
@@ -627,19 +755,7 @@ section {
         grid-template-columns: 1fr
     }
 
-    .timeline::after {
-        left: 31px
-    }
-
-    .timeline-item {
-        width: 100%;
-        padding-left: 70px;
-        padding-right: 25px
-    }
-
-    .timeline-item::after {
-        left: 21px
-    }
+    /* Removed timeline styles */
 
     .nav-links {
         position: fixed;
